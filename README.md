@@ -8,7 +8,7 @@
 
 | プラグイン | URL |
 |---|---|
-| ホロライブ（`hololive.peamapack`。非公式のファン作品） | `https://github.com/dice3d6/peama-plugins/releases/download/hololive-v1.0.0/hololive.zip` |
+| ホロライブ（`hololive.peamapack`。非公式のファン作品） | `https://github.com/dice3d6/peama-plugins/releases/download/hololive-v1.0.1/hololive.zip` |
 
 zip は Releases に置いている（タグ `{プラグインの ID}-v{版}`、ファイル名 `{プラグインの ID}.zip`）。フォルダを手元に落として「ファイルから追加…」で選んでもよい。
 
