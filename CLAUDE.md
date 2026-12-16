@@ -1,6 +1,6 @@
 # peama-plugins
 
-麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）。Peama のリポジトリからは `submodules/peama-plugins` に submodule として入っている。
+麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）。Peama のリポジトリからは `submodules/yoshinag/peama-plugins` に submodule として入っている。
 
 ## Git 運用ルール
 
