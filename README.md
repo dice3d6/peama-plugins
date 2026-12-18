@@ -2,7 +2,7 @@
 
 麻雀牌のパズルのアプリ「Peama（ペアま）」のプラグイン（`*.peamapack`）。
 
-アプリ: <https://foo-tec.com/peama/>（macOS・iPhone・iPad。無料）
+アプリ: <https://foo-tec.com/peama/>（macOS・iPhone・iPad）
 
 ## 取り込み方
 
