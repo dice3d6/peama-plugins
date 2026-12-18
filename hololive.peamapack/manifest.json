@@ -2,7 +2,7 @@
   "format": 1,
   "id": "hololive",
   "name": "ホロライブ",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "summary": "ホロライブのタレント 75 人と、関係値ペア。非公式のファン作品です。",
   "notice": "非公式のファン作品です。https://hololivepro.com/terms/ に従っています。",
   "source": "タレント一覧: https://hololive.hololivepro.com/talents/",
