@@ -1,6 +1,8 @@
 # peama-plugins
 
-麻雀牌のパズルのアプリ「Peama」のプラグイン（`*.peamapack`）。
+麻雀牌のパズルのアプリ「Peama（ペアま）」のプラグイン（`*.peamapack`）。
+
+アプリ: <https://foo-tec.com/peama/>（macOS・iPhone・iPad。無料）
 
 ## 取り込み方
 
